@@ -1,27 +1,33 @@
 # Kevin Capponi
 
-**Expert IT SysOps & Cloud · Fondateur de [Kapinfo](https://kapinfo.fr/)**
+**Ingénieur systèmes · SysOps & Cloud · Fondateur de [Kapinfo](https://kapinfo.fr/)**
 
-Je travaille sur les infrastructures, la virtualisation et les services cloud. Je développe aussi des applications web et des jeux chez [Kapinfo Studio](https://studio.kapinfo.fr/). Voici trois problèmes que j’ai résolus dans mes projets, avec le code pour les reproduire.
+Depuis plus de dix ans, je travaille sur les infrastructures d’entreprise, de la virtualisation à la reprise d’activité. Mes outils du quotidien incluent Windows Server, Active Directory, PowerShell, VMware et Hyper-V.
 
-[Mon parcours](https://www.capponi.fr/) · [Mes jeux et applications](https://studio.kapinfo.fr/) · [LinkedIn](https://www.linkedin.com/in/kevin-capponi-558254239/)
+Chez [Kapinfo Studio](https://studio.kapinfo.fr/), je développe aussi des applications web et des jeux. Pour réunir mes projets au même endroit, j’ai construit un loft 3D que tu peux visiter dans ton navigateur.
 
-## Comment garder le rôle du loup secret ?
+[Mon parcours](https://www.capponi.fr/) · [LinkedIn](https://www.linkedin.com/in/kevin-capponi-558254239/) · [Entrer dans le loft](https://www.capponuts.fr/hub)
 
-[![Werewolf, jeu de déduction multijoueur à Brumelune](https://www.joinwerewolf.com/og-image.jpg)](https://www.joinwerewolf.com/)
+[![Le loft de nuit avec le bureau, la borne D-Ops et le tapis Werewolf. Cliquer pour le visiter.](loft.jpg)](https://www.capponuts.fr/hub)
 
-Dans **Werewolf**, 4 à 12 joueurs partagent le même village. Un témoin peut découvrir une victime sans apprendre qui l’a mordue. Le moteur JavaScript calcule ce que chacun peut voir à chaque instant. Les 30 scénarios de test tournent avec Bun.
+Essaie la borne d’arcade pour découvrir [D-Ops](https://studio.kapinfo.fr/dops) et [Albert Overload](https://studio.kapinfo.fr/albert-overload), ou clique sur le tapis pour rejoindre [Werewolf](https://www.joinwerewolf.com/).
 
-[Explorer le moteur](https://github.com/capponuts/werewolf-engine) · [Lire les tests](https://github.com/capponuts/werewolf-engine/blob/main/game.test.js) · [Jouer](https://www.joinwerewolf.com/)
+## Dans le code
 
-## Comment contourner les meubles dans une scène 3D ?
+### Comment contourner le canapé du loft ?
 
-Dans mon loft **Three.js**, il suffit de cliquer au sol pour déplacer le personnage. Le module TypeScript construit un graphe à partir des coins visibles des meubles et calcule le trajet. Quatre tests permettent de reproduire les déplacements sans charger la scène.
+Un clic au sol donne une destination au personnage. Si un meuble bloque le passage, mon module TypeScript relie les coins visibles et utilise l’algorithme de Dijkstra pour trouver un chemin. Les quatre tests reproduisent les déplacements sans charger la scène Three.js.
 
-[Explorer la navigation](https://github.com/capponuts/three-loft-navigation) · [Voir les quatre cas](https://github.com/capponuts/three-loft-navigation/blob/main/navigation.test.ts)
+[Lire le calcul du trajet](https://github.com/capponuts/three-loft-navigation/blob/main/navigation.ts) · [Voir les tests](https://github.com/capponuts/three-loft-navigation/blob/main/navigation.test.ts)
 
-## Comment générer un CV depuis un site Next.js ?
+### Comment garder le rôle du loup secret ?
 
-Sur **capponi.fr**, une route serveur transforme un composant React en PDF à la demande. La version publique du portfolio inclut aussi les animations au défilement et la gestion du thème.
+Dans Werewolf, 4 à 12 joueurs partagent le même village. Un témoin peut découvrir une victime sans apprendre qui l’a mordue. Le moteur JavaScript calcule une vue différente pour chaque joueur. Les 30 scénarios de test tournent avec Bun.
+
+[Explorer le moteur](https://github.com/capponuts/werewolf-engine) · [Lire les scénarios](https://github.com/capponuts/werewolf-engine/blob/main/game.test.js) · [Jouer](https://www.joinwerewolf.com/)
+
+### Comment générer un CV depuis un site Next.js ?
+
+Sur capponi.fr, une route serveur transforme un composant React en PDF à la demande. La version publique du portfolio inclut aussi les animations au défilement avec GSAP et la gestion du thème.
 
 [Explorer le portfolio](https://github.com/capponuts/portfolio-web) · [Lire la route PDF](https://github.com/capponuts/portfolio-web/blob/main/app/api/cv/route.ts) · [Voir le site](https://www.capponi.fr/)
